@@ -24,3 +24,7 @@ Structuur van de beheersite:
                 /Team/{:id}
           /Wedstrijd/{:id}
 
+    /Tools
+          /FENViewer
+          /GameViewer
+    /Help
